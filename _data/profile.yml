@@ -28,9 +28,9 @@ results:
     where: JPMorgan Chase
 
 about:
-  - I am a technology executive with more than 25 years of experience in enterprise architecture, cloud transformation, platform engineering and data modernization, most of it in financial services.
-  - I lead strategy and governance in highly regulated environments. That covers operating models, modernization roadmaps, resilience and technology standards. I have built architecture teams, governed multi-million-dollar cloud portfolios and worked with executives to tie technology spending to business outcomes.
-  - I still build. I have led work on Azure landing zones, Lakehouse platforms and automation frameworks, and I publish code that others can run.
+  - I spent almost ten years as a database administrator at JPMorgan Chase, working on the systems behind Chase.com bill pay. I've worked in or around banks for most of my career since.
+  - Today I'm at Microsoft, leading enterprise architecture for a large financial services company. A lot of the job is working out what to modernize, what it should cost, and how to do it in a business where security and compliance come first.
+  - I still build things myself. Automation has been the common thread, from SQL Server deployments years ago to private Azure networks and AI tools now. I put the code on GitHub and write up what worked, and what didn't, on my blog.
 
 experience:
   - company: Microsoft
