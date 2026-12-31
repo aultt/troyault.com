@@ -14,35 +14,33 @@ links:
   credly: https://www.credly.com/users/troy-ault
 
 results:
-  - figure: $50M
-    text: Azure portfolio governed
-    where: Microsoft, today
+  - figure: $50M+
+    text: Azure portfolios governed
   - figure: 86%
     text: faster SQL Server deployments through standard, automated builds
-    where: Microsoft, 2017–2022
   - figure: $350K+
     text: saved each year by optimizing cloud architecture
-    where: Microsoft, 2017–2022
   - figure: 65%
     text: less time to resolve incidents on critical banking platforms
-    where: JPMorgan Chase
 
 about:
-  - I spent almost ten years as a database administrator at JPMorgan Chase, working on the systems behind Chase.com bill pay. I've worked in or around banks for most of my career since.
-  - Today I'm at Microsoft, leading enterprise architecture for a large financial services company. A lot of the job is working out what to modernize, what it should cost, and how to do it in a business where security and compliance come first.
-  - I still build things myself. Automation has been the common thread, from SQL Server deployments years ago to private Azure networks and AI tools now. I put the code on GitHub and write up what worked, and what didn't, on my blog.
+  - "My career has been defined by bringing technology, business strategy, and innovation together in one of the world's most highly regulated industries: financial services."
+  - "From nearly a decade supporting critical banking systems at JPMorgan Chase to leading enterprise architecture at Microsoft, I've built my career on solving complex problems where technology decisions have real business consequences."
+  - "Today, I drive cloud, data, and AI transformation, helping financial services leaders navigate modernization, technology investments, and responsible innovation without compromising security, resilience, or regulatory compliance."
+  - "What hasn't changed is my passion for building. I remain hands-on with architecture, automation, and emerging technologies because I believe effective technology leadership comes from understanding both the strategy and the engineering behind it."
+  - "Through GitHub and my blog, I share what I build, what I learn, and the practical lessons that come from turning ideas into working solutions."
 
 experience:
   - company: Microsoft
     roles:
       - title: Chief Enterprise Architect
         dates: Dec 2024 – present
-        summary: Lead enterprise architecture for a major financial services organization across cloud, data, AI and platform engineering.
+        summary: Drive enterprise technology transformation across the financial services industry, partnering with leading banking, capital markets, and insurance organizations to modernize technology platforms, accelerate innovation, and manage enterprise risk.
         points:
-          - Govern a $50M Azure portfolio, including investment, capacity planning and modernization.
-          - Direct an architecture team spanning cloud, data, AI and platform engineering.
-          - Set AI governance and architecture standards, and guide AI adoption strategy.
-          - Advise executives on technology direction.
+          - Provide strategic oversight of $50M+ in Azure investments, balancing capacity planning, modernization, operational efficiency, and risk.
+          - Lead cross-functional architecture teams spanning cloud, data, AI, and platform engineering.
+          - Shape enterprise AI strategies, architecture standards, and governance frameworks that enable secure, scalable, and responsible innovation.
+          - Advise senior executives on technology strategy, investment priorities, and enterprise-wide transformation.
   - company: Bank of America
     roles:
       - title: SVP, Principal Cloud Engineer
