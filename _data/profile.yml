@@ -14,7 +14,7 @@ links:
   credly: https://www.credly.com/users/troy-ault
 
 results:
-  - figure: $50M
+  - figure: $50M+
     text: Azure portfolio governed
   - figure: 86%
     text: faster SQL Server deployments through standard, automated builds
