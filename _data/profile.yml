@@ -16,16 +16,12 @@ links:
 results:
   - figure: $50M
     text: Azure portfolio governed
-    where: Microsoft, today
   - figure: 86%
     text: faster SQL Server deployments through standard, automated builds
-    where: Microsoft, 2017–2022
   - figure: $350K+
     text: saved each year by optimizing cloud architecture
-    where: Microsoft, 2017–2022
   - figure: 65%
     text: less time to resolve incidents on critical banking platforms
-    where: JPMorgan Chase
 
 about:
   - I spent almost ten years as a database administrator at JPMorgan Chase, working on the systems behind Chase.com bill pay. I've worked in or around banks for most of my career since.

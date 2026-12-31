@@ -64,7 +64,6 @@ a:hover { text-decoration-thickness: 2px; }
 .results li { display: flex; flex-direction: column; }
 .results strong { font-size: 2.75rem; font-weight: 750; line-height: 1.1; letter-spacing: -0.03em; color: var(--amber); }
 .results span { margin-top: 0.5rem; line-height: 1.45; }
-.results small { margin-top: 0.5rem; font-size: 0.9375rem; color: #b4bcd6; }
 
 /* Sections */
 .block { display: grid; grid-template-columns: 13rem 1fr; gap: 1.5rem 3rem; padding-block: 4.5rem; scroll-margin-top: 1rem; }
@@ -142,7 +141,6 @@ a:hover { text-decoration-thickness: 2px; }
   .results, .footer { background: none; color: var(--ink); }
   .results ul { grid-template-columns: repeat(4, 1fr); gap: 12pt; padding-block: 8pt; border-block: 1px solid var(--line); }
   .results strong { font-size: 15pt; color: var(--navy); }
-  .results small { font-size: 8.5pt; color: var(--muted); }
   .block { display: block; padding-block: 12pt; }
   .block h2 { margin-bottom: 6pt; font-size: 14pt; break-after: avoid; }
   .prose p:first-child { font-size: inherit; }
