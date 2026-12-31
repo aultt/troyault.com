@@ -35,29 +35,30 @@ experience:
     roles:
       - title: Chief Enterprise Architect
         dates: Dec 2024 – present
-        summary: Drive enterprise technology transformation across the financial services industry, partnering with leading banking, capital markets, and insurance organizations to modernize technology platforms, accelerate innovation, and manage enterprise risk.
+        summary: I guide $50M+ in Azure investments for banking, capital markets, and insurance organizations, helping executives modernize technology, adopt AI, and manage enterprise risk.
         points:
-          - Provide strategic oversight of $50M+ in Azure investments, balancing capacity planning, modernization, operational efficiency, and risk.
-          - Lead cross-functional architecture teams spanning cloud, data, AI, and platform engineering.
-          - Shape enterprise AI strategies, architecture standards, and governance frameworks that enable secure, scalable, and responsible innovation.
           - Advise senior executives on technology strategy, investment priorities, and enterprise-wide transformation.
+          - Lead cross-functional architecture teams spanning cloud, data, AI, and platform engineering.
+          - Shape AI strategy, architecture standards, and governance for secure, responsible innovation.
+          - Balance capacity planning, modernization, operational efficiency, and risk across the portfolio.
   - company: Bank of America
     roles:
       - title: SVP, Principal Cloud Engineer
         dates: Dec 2023 – Dec 2024
-        summary: Owned Azure data platform architecture for tightly controlled, regulated workloads.
+        summary: Owned Azure data platform architecture for highly regulated workloads, leading a team of ten architects and developers.
         points:
-          - Led a team of ten architects and developers.
           - Designed governed landing zones and Lakehouse patterns that shortened time to market and strengthened compliance.
-          - Defined patterns for encryption, lineage, access control and automated deployment.
+          - Set cloud data architecture and governance models for secure enterprise adoption.
+          - Defined standards for encryption, lineage, access control, and automated deployment.
+          - Advised on resilience engineering, observability, and cloud security posture.
   - company: Teradata
     roles:
       - title: Director, Cloud Architecture
         dates: Jan 2022 – Dec 2023
-        summary: Led the team accelerating Azure integration for financial services customers.
+        summary: Led the team accelerating Azure integration for financial services customers, and helped secure multi-million-dollar win-backs through executive engagement.
         points:
-          - Launched the Azure Data Factory connector for Teradata, negotiated with Microsoft, which opened up more than 90 Azure services.
-          - Secured multi-million-dollar win-backs through executive engagements.
+          - Negotiated a joint capability with Microsoft that opened up 90+ Azure services to Teradata customers.
+          - Launched the Azure Data Factory connector for Teradata.
           - Directed customer escalations and architecture reviews to protect contracts and outcomes.
   - company: Microsoft
     roles:
@@ -65,22 +66,25 @@ experience:
         dates: Nov 2017 – Jan 2022
         summary: Led cloud platform architecture for financial services clients with strict compliance and availability requirements.
         points:
-          - Delivered more than $350K in annual operational savings through architecture optimization.
-          - Standardized SQL Server deployments, making delivery 86% faster across global teams.
-          - Mentored architects and engineers in architecture discipline and design quality.
+          - Made SQL Server deployments 86% faster across global teams by standardizing the architecture.
+          - Saved $350K+ a year through cloud architecture optimization.
+          - Managed cross-functional account teams and mentored architects and engineers.
       - title: Sr. Premier Field Engineer
         dates: Apr 2012 – Nov 2017
-        summary: Built automation frameworks that saved more than 950 hours of operations work a year.
+        summary: Built automation frameworks that saved 950+ hours of operations work a year.
+        points:
+          - Contributed to SqlServerDsc, the community module for deploying and configuring SQL Server.
+          - Created reusable, data-driven configuration tools and shared them as open source.
   - company: HSN
     roles:
       - title: Sr. Architect
         dates: Sep 2010 – Apr 2012
-        summary: Cut licensing costs by 50% and designed resilient platforms with near-zero downtime.
+        summary: Cut licensing costs by 50% and designed resilient platforms with near-zero downtime for a national retailer.
   - company: JPMorgan Chase
     roles:
       - title: Sr. Database Administrator
         dates: Dec 2000 – Sep 2010
-        summary: Worked on the databases behind Chase.com bill pay and alerts, and cut incident resolution time by 65%.
+        summary: Cut incident resolution time by 65% on mission-critical consumer banking platforms, including the databases behind Chase.com bill pay and alerts.
 
 projects:
   - group: Private by design on Azure
