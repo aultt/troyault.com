@@ -35,12 +35,12 @@ experience:
     roles:
       - title: Chief Enterprise Architect
         dates: Dec 2024 – present
-        summary: Lead enterprise architecture for a major financial services organization across cloud, data, AI and platform engineering.
+        summary: Drive enterprise technology transformation across the financial services industry, partnering with leading banking, capital markets, and insurance organizations to modernize technology platforms, accelerate innovation, and manage enterprise risk.
         points:
-          - Govern a $50M Azure portfolio, including investment, capacity planning and modernization.
-          - Direct an architecture team spanning cloud, data, AI and platform engineering.
-          - Set AI governance and architecture standards, and guide AI adoption strategy.
-          - Advise executives on technology direction.
+          - Provide strategic oversight of $50M+ in Azure investments, balancing capacity planning, modernization, operational efficiency, and risk.
+          - Lead cross-functional architecture teams spanning cloud, data, AI, and platform engineering.
+          - Shape enterprise AI strategies, architecture standards, and governance frameworks that enable secure, scalable, and responsible innovation.
+          - Advise senior executives on technology strategy, investment priorities, and enterprise-wide transformation.
   - company: Bank of America
     roles:
       - title: SVP, Principal Cloud Engineer
