@@ -24,9 +24,11 @@ results:
     text: less time to resolve incidents on critical banking platforms
 
 about:
-  - I spent almost ten years as a database administrator at JPMorgan Chase, working on the systems behind Chase.com bill pay. I've worked in or around banks for most of my career since.
-  - Today I'm at Microsoft, leading enterprise architecture for a large financial services company. A lot of the job is working out what to modernize, what it should cost, and how to do it in a business where security and compliance come first.
-  - I still build things myself. Automation has been the common thread, from SQL Server deployments years ago to private Azure networks and AI tools now. I put the code on GitHub and write up what worked, and what didn't, on my blog.
+  - "My career has been defined by bringing technology, business strategy, and innovation together in one of the world's most highly regulated industries: financial services."
+  - "From nearly a decade supporting critical banking systems at JPMorgan Chase to leading enterprise architecture at Microsoft, I've built my career on solving complex problems where technology decisions have real business consequences."
+  - "Today, I drive cloud, data, and AI transformation, helping financial services leaders navigate modernization, technology investments, and responsible innovation without compromising security, resilience, or regulatory compliance."
+  - "What hasn't changed is my passion for building. I remain hands-on with architecture, automation, and emerging technologies because I believe effective technology leadership comes from understanding both the strategy and the engineering behind it."
+  - "Through GitHub and my blog, I share what I build, what I learn, and the practical lessons that come from turning ideas into working solutions."
 
 experience:
   - company: Microsoft
