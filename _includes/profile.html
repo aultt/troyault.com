@@ -1,0 +1,136 @@
+{%- assign p = site.data.profile -%}
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top wrap">
+  <a class="top-name" href="/">{{ p.name }}</a>
+  <nav aria-label="Main">
+    <a href="#experience">Experience</a>
+    <a href="#open-source">Open source</a>
+    <a href="{{ p.links.blog }}">Blog</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-text">
+      <h1>{{ p.name }}</h1>
+      <p class="hero-role">{{ p.role }}, {{ p.employer }}</p>
+      <p class="hero-statement">{{ p.statement }}</p>
+      <p class="actions">
+        <a class="button" href="{{ p.links.linkedin }}">Connect on LinkedIn</a>
+        <a class="button button-quiet" href="{{ p.links.github }}">See code on GitHub</a>
+      </p>
+    </div>
+    <img class="hero-photo" src="/assets/img/troy-ault.jpg" width="924" height="1000" alt="{{ p.name }}, smiling with arms crossed, in a navy jacket and glasses" fetchpriority="high">
+  </section>
+
+  <section class="results" aria-label="Selected results">
+    <ul class="wrap">
+      {%- for r in p.results %}
+      <li>
+        <strong>{{ r.figure }}</strong>
+        <span>{{ r.text }}</span>
+        <small>{{ r.where }}</small>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section class="block wrap" id="about">
+    <h2>About</h2>
+    <div class="prose">
+      {%- for para in p.about %}
+      <p>{{ para }}</p>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="block wrap" id="experience">
+    <h2>Experience</h2>
+    <div>
+      {%- for job in p.experience %}
+      <article class="job">
+        <h3>{{ job.company }}</h3>
+        <div>
+          {%- for role in job.roles %}
+          <div class="role">
+            <h4>{{ role.title }}</h4>
+            <p class="dates">{{ role.dates }}</p>
+            <p>{{ role.summary }}</p>
+            {%- if role.points %}
+            <ul>
+              {%- for point in role.points %}
+              <li>{{ point }}</li>
+              {%- endfor %}
+            </ul>
+            {%- endif %}
+          </div>
+          {%- endfor %}
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="block wrap" id="open-source">
+    <h2>Open source</h2>
+    <div>
+      {%- for g in p.projects %}
+      <div class="project-group">
+        <h3>{{ g.group }}</h3>
+        {%- if g.note %}
+        <p class="note">{{ g.note }}</p>
+        {%- endif %}
+        <ul class="projects">
+          {%- for item in g.items %}
+          <li>
+            <a href="{{ item.url }}">{{ item.name }}</a>
+            <p>{{ item.text }}</p>
+          </li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="block wrap" id="writing">
+    <h2>Writing</h2>
+    <div>
+      <ul class="writing">
+        {%- for w in p.writing %}
+        <li><a href="{{ w.url }}">{{ w.title }}</a> <span>{{ w.year }}</span></li>
+        {%- endfor %}
+      </ul>
+      <p><a href="{{ p.links.blog }}">All posts on blog.aziac.net</a></p>
+    </div>
+  </section>
+
+  <section class="block wrap" id="background">
+    <h2>Background</h2>
+    <dl class="facts">
+      {%- for e in p.expertise %}
+      <div><dt>{{ e.area }}</dt><dd>{{ e.text }}</dd></div>
+      {%- endfor %}
+      <div>
+        <dt>Education</dt>
+        {%- for e in p.education %}
+        <dd>{{ e.degree }}, {{ e.school }}</dd>
+        {%- endfor %}
+      </div>
+      <div><dt>Credentials</dt><dd><a href="{{ p.links.credly }}">Certification history on Credly</a></dd></div>
+      <div><dt>Outside work</dt><dd>{{ p.interests }}</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>{{ p.name }}, {{ p.location }}. Views and code are my own.</p>
+    <nav aria-label="Profiles">
+      <a href="{{ p.links.linkedin }}">LinkedIn</a>
+      <a href="{{ p.links.github }}">GitHub</a>
+      <a href="{{ p.links.blog }}">Blog</a>
+    </nav>
+  </div>
+</footer>

@@ -1,0 +1,39 @@
+{%- assign p = site.data.profile -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ p.name }} | {{ p.role }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="canonical" href="{{ site.url }}/">
+  {%- if page.noindex %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ p.name }} | {{ p.role }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:image" content="{{ site.url }}/assets/img/troy-ault.jpg">
+  <meta property="og:image:alt" content="Portrait of {{ p.name }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ p.name | jsonify }},
+    "jobTitle": {{ p.role | jsonify }},
+    "worksFor": { "@type": "Organization", "name": {{ p.employer | jsonify }} },
+    "url": "{{ site.url }}/",
+    "image": "{{ site.url }}/assets/img/troy-ault.jpg",
+    "sameAs": [{{ p.links.linkedin | jsonify }}, {{ p.links.github | jsonify }}, {{ p.links.blog | jsonify }}, {{ p.links.credly | jsonify }}]
+  }
+  </script>
+</head>
+<body>
+{{ content }}
+</body>
+</html>

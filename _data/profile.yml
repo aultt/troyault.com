@@ -1,0 +1,158 @@
+# All of the site's content lives here. Edit this file to update the page.
+# Employment titles, dates and results follow linkedin.com/in/troyault (checked 2026-12-31).
+
+name: Troy Ault
+role: Chief Enterprise Architect
+employer: Microsoft
+location: Columbus, Ohio
+statement: I help financial services organizations modernize cloud, data and AI platforms without adding risk.
+
+links:
+  linkedin: https://www.linkedin.com/in/troyault
+  github: https://github.com/aultt
+  blog: https://blog.aziac.net
+  credly: https://www.credly.com/users/troy-ault
+
+results:
+  - figure: $50M
+    text: Azure portfolio governed
+    where: Microsoft, today
+  - figure: 86%
+    text: faster SQL Server deployments through standard, automated builds
+    where: Microsoft, 2017–2022
+  - figure: $350K+
+    text: saved each year by optimizing cloud architecture
+    where: Microsoft, 2017–2022
+  - figure: 65%
+    text: less time to resolve incidents on critical banking platforms
+    where: JPMorgan Chase
+
+about:
+  - I am a technology executive with more than 25 years of experience in enterprise architecture, cloud transformation, platform engineering and data modernization, most of it in financial services.
+  - I lead strategy and governance in highly regulated environments. That covers operating models, modernization roadmaps, resilience and technology standards. I have built architecture teams, governed multi-million-dollar cloud portfolios and worked with executives to tie technology spending to business outcomes.
+  - I still build. I have led work on Azure landing zones, Lakehouse platforms and automation frameworks, and I publish code that others can run.
+
+experience:
+  - company: Microsoft
+    roles:
+      - title: Chief Enterprise Architect
+        dates: Dec 2024 – present
+        summary: Lead enterprise architecture for a major financial services organization across cloud, data, AI and platform engineering.
+        points:
+          - Govern a $50M Azure portfolio, including investment, capacity planning and modernization.
+          - Direct an architecture team spanning cloud, data, AI and platform engineering.
+          - Set AI governance and architecture standards, and guide AI adoption strategy.
+          - Advise executives on technology direction.
+  - company: Bank of America
+    roles:
+      - title: SVP, Principal Cloud Engineer
+        dates: Dec 2023 – Dec 2024
+        summary: Owned Azure data platform architecture for tightly controlled, regulated workloads.
+        points:
+          - Led a team of ten architects and developers.
+          - Designed governed landing zones and Lakehouse patterns that shortened time to market and strengthened compliance.
+          - Defined patterns for encryption, lineage, access control and automated deployment.
+  - company: Teradata
+    roles:
+      - title: Director, Cloud Architecture
+        dates: Jan 2022 – Dec 2023
+        summary: Led the team accelerating Azure integration for financial services customers.
+        points:
+          - Launched the Azure Data Factory connector for Teradata, negotiated with Microsoft, which opened up more than 90 Azure services.
+          - Secured multi-million-dollar win-backs through executive engagements.
+          - Directed customer escalations and architecture reviews to protect contracts and outcomes.
+  - company: Microsoft
+    roles:
+      - title: Sr. Cloud Solution Architect
+        dates: Nov 2017 – Jan 2022
+        summary: Led cloud platform architecture for financial services clients with strict compliance and availability requirements.
+        points:
+          - Delivered more than $350K in annual operational savings through architecture optimization.
+          - Standardized SQL Server deployments, making delivery 86% faster across global teams.
+          - Mentored architects and engineers in architecture discipline and design quality.
+      - title: Sr. Premier Field Engineer
+        dates: Apr 2012 – Nov 2017
+        summary: Built automation frameworks that saved more than 950 hours of operations work a year.
+  - company: HSN
+    roles:
+      - title: Sr. Architect
+        dates: Sep 2010 – Apr 2012
+        summary: Cut licensing costs by 50% and designed resilient platforms with near-zero downtime.
+  - company: JPMorgan Chase
+    roles:
+      - title: Sr. Database Administrator
+        dates: Dec 2000 – Sep 2010
+        summary: Worked on the databases behind Chase.com bill pay and alerts, and cut incident resolution time by 65%.
+
+projects:
+  - group: Private by design on Azure
+    note: Six Terraform and OpenTofu builds that keep Azure services off the public internet or tightly control who can reach them. Each has a diagram and tests that run without a subscription.
+    items:
+      - name: Private AKS
+        url: https://github.com/aultt/Azure-Private-AKS-POC
+        text: Kubernetes with a private API server, registry and Key Vault, encrypted with your own keys.
+      - name: Network Security Perimeter
+        url: https://github.com/aultt/Azure-Network-Security-Perimeter-POC
+        text: One perimeter that controls access to storage, Event Hub and Key Vault.
+      - name: Private Event Grid
+        url: https://github.com/aultt/Azure-Private-Event-Grid-POC
+        text: Publish events to a topic with no public access.
+      - name: API Management Standard v2
+        url: https://github.com/aultt/Azure-APIM-Standard-V2-Private-POC
+        text: Call Azure OpenAI from on-premises through a private gateway.
+      - name: API Management self-hosted gateway
+        url: https://github.com/aultt/Azure-APIM-Self-Hosted-Gateway-POC
+        text: A gateway on Kubernetes in front of an on-premises MCP server.
+      - name: Copilot Studio to MCP over Relay
+        url: https://github.com/aultt/Azure-Copilot-Studio-MCP-Relay-POC
+        text: Let Copilot Studio call an on-premises MCP server with no inbound ports.
+  - group: Community and earlier work
+    items:
+      - name: Azure Landing Zones Bicep
+        url: https://github.com/Azure/ALZ-Bicep
+        text: Contributor to Microsoft's modules for deploying Azure landing zones.
+      - name: SqlServerDsc
+        url: https://github.com/dsccommunity/SqlServerDsc
+        text: Contributor to the community module for deploying and configuring SQL Server.
+      - name: Azure Spring Apps reference architecture
+        url: https://github.com/Azure/azure-spring-apps-landing-zone-accelerator
+        text: Quickstarts for running Azure Spring Apps in an enterprise landing zone.
+      - name: Oracle on Azure
+        url: https://github.com/microsoft/azure-oracle/tree/master/OraAzure-Terraform/Oracle_Single
+        text: Terraform that deploys Oracle on an Azure virtual machine. Archived.
+      - name: Azure Terraform Lab in a Box
+        url: https://github.com/aultt/Azure-Terraform-LabinaBox
+        text: A hybrid, multi-region lab built from landing zones and private endpoints.
+      - name: DSC SQL composite resources
+        url: https://github.com/aultt/DSCSQLCompositeResources
+        text: Reusable building blocks that cut duplicate SQL Server configuration code.
+      - name: DSC data-driven deployment
+        url: https://github.com/microsoft/DSC-data-driven-deployment
+        text: A database-backed approach to managing server configuration, including the LabInaBox sandbox tool. Archived.
+
+writing:
+  - title: "Private by Design: Six Azure Builds You Can Automate Today"
+    url: https://blog.aziac.net/blog/Private-by-Design-Six-Azure-Builds/
+    year: 2026
+  - title: Oracle Infrastructure as Code in Azure
+    url: https://blog.aziac.net/blog/Oracle-Infrastructure-as-Code-in-Azure/
+    year: 2021
+  - title: Azure DevOps for the Data Engineer
+    url: https://blog.aziac.net/blog/Azure-DevOps-for-the-Data-Engineer-Part1/
+    year: 2020
+
+expertise:
+  - area: Strategy
+    text: Enterprise architecture, governance, operating models, executive advisory, negotiation
+  - area: Cloud and platforms
+    text: Azure landing zones, platform engineering, infrastructure as code, resilience, observability
+  - area: Data and AI
+    text: Lakehouse architecture, SQL Server modernization, AI governance and adoption
+
+education:
+  - degree: MBA, IT Management
+    school: Western Governors University
+  - degree: BS, Computer Science
+    school: The Ohio State University
+
+interests: Travel, cars and gaming
